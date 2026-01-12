@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI YouTube Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="icon">🤖</span>
+                <h1>YT Chatbot</h1>
+            </div>
+            
+            <div class="guidelines">
+                <h3>How to use:</h3>
+                <ul>
+                    <li><span>1</span> Paste a YouTube Video URL.</li>
+                    <li><span>2</span> Click "Analyze" to process.</li>
+                    <li><span>3</span> Chat with the AI about the content!</li>
+                </ul>
+            </div>
+
+            <div class="input-section">
+                <input type="text" id="video-url" placeholder="https://youtube.com/watch?v=...">
+                <button id="ingest-btn" onclick="ingestVideo()">Analyze Video</button>
+            </div>
+
+            <div id="loader" class="loader" style="display: none;"></div>
+            <p id="system-status" class="status-text">Ready to assist...</p>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <h2>AI Video Consultant</h2>
+                <p>Summarize and query any YouTube video in seconds.</p>
+            </header>
+
+            <div id="chat-window" class="chat-window">
+                <div class="message system">Hello! I'm your AI assistant. Paste a link on the left to start our conversation.</div>
+            </div>
+
+            <footer class="chat-input-container">
+                <input type="text" id="user-input" placeholder="Ask a question about the video...">
+                <button id="send-btn" onclick="sendMessage()">➔</button>
+            </footer>
+        </main>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>

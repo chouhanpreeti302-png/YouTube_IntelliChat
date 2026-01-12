@@ -1,0 +1,11 @@
+# Ignore the virtual environments
+venv/
+.venv/
+
+# Ignore the security keys 
+.env
+Backend/.env
+
+# Ignore temporary Python files (trash)
+__pycache__/
+.DS_Store
